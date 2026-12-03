@@ -1,0 +1,13 @@
+{
+  "name": "trueshield-intelligence",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TrueShield Intelligence - run everything from this folder",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "dev": "node run.js dev",
+    "start": "node run.js start",
+    "install:all": "node run.js install",
+    "test": "node run.js test"
+  }
+}
